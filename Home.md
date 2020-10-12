@@ -8,7 +8,7 @@ The DEHP Common library makes use of the [DEHP Common library](https://github.co
 
 ### License
 
-The DEHP Common library is provided to the community under the [GNU General Public License](https://github.com/RHEAGROUP/DEHP-ECOSIMPRO/blob/master/LICENSE).
+The DEHP Common library is provided to the community under the [GNU General Public License](https://github.com/RHEAGROUP/DEHP-Common/blob/master/LICENSE).
 
 ## Documentation
 
