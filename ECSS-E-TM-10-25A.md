@@ -12,9 +12,9 @@ When viewed in a specific project context, the information provided in this Tech
 * Enable real-time collaboration and joint activities among multiple organizations / facilities.
 
 ECSS-E-TM-10-25 contains 3 annexes that can be used to create software implementations:
-* [Annex A](https://github.com/RHEAGROUP/CDP4-SDK-Community-Edition/wiki/ECSS-E-TM-10-25A-Annex-A): The formal definition of the _Space_ Engineering Information Model (SEIM).
+* [Annex A](https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki/ECSS-E-TM-10-25A-Annex-A): The formal definition of the _Space_ Engineering Information Model (SEIM).
 * Annex B: The formal definition of the Space Engineering Reference Data Library (SERDL).
-* [Annex C](https://github.com/RHEAGROUP/CDP4-SDK-Community-Edition/wiki/Annex-C): The formal definition of the **Web Services REST API**, and the **JSON Exchange File Format**
+* [Annex C](https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki/Annex-C): The formal definition of the **Web Services REST API**, and the **JSON Exchange File Format**
 
 > parts of this text have been copied from the ECSS website and can be found [here](http://ecss.nl/hbstms/ecss-e-tm-10-25a-engineering-design-model-data-exchange-cdf-20-october-2010/);
 >
